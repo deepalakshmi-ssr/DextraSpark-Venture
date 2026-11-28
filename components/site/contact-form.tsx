@@ -69,7 +69,10 @@ Regards,
 ${name}`,
     )
 
-    window.location.href = `mailto:wmahes991@gmail.com?subject=${subject}&body=${body}`
+    window.open(
+   `https://mail.google.com/mail/?view=cm&fs=1&to=wmahes991@gmail.com&su=${subject}&body=${body}`,
+   "_blank",
+   )
 
     formRef.current?.reset()
   }
