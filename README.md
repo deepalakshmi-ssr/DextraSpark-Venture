@@ -1,196 +1,270 @@
-# ⚡ DextraSpark — Technology Ventures
+ <div align="center">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/DextraSpark-Technology%20Ventures-D4AF37?style=for-the-badge" alt="DextraSpark"/>
-  <img src="https://img.shields.io/badge/Status-Live-2ea44f?style=for-the-badge" alt="Live"/>
-  <img src="https://img.shields.io/badge/Deployment-Vercel-black?style=for-the-badge&logo=vercel" alt="Vercel"/>
-</p>
+# ⚡ D E X T R A S P A R K
 
-<h3 align="center">We Build Technology Around Problems That Matter.</h3>
+### TECHNOLOGY • INNOVATION • VENTURES
 
-<p align="center">
-  Exploring ideas. Engineering solutions. Creating meaningful impact.
-</p>
+**We Build Technology Around Problems That Matter.**
 
-<p align="center">
-  <a href="https://dextraspark-tech-company.vercel.app/">🌐 Live Website</a> •
-  <a href="https://github.com/deepalakshmi-ssr/DextraSpark-Venture">💻 GitHub Repository</a>
-</p>
+Turning ambitious ideas into meaningful technological solutions.
 
----
+<br/>
 
-## 🚀 About DextraSpark
+<a href="https://dextraspark-tech-company.vercel.app/">
+  <img src="https://img.shields.io/badge/🌐_EXPLORE_WEBSITE-D4AF37?style=for-the-badge&labelColor=101010" alt="Explore Website"/>
+</a>
+<a href="https://github.com/deepalakshmi-ssr/DextraSpark-Venture">
+  <img src="https://img.shields.io/badge/GITHUB-REPOSITORY-white?style=for-the-badge&logo=github&logoColor=black&labelColor=101010" alt="GitHub Repository"/>
+</a>
 
-**DextraSpark** is a technology venture focused on exploring ideas, engineering innovative solutions, and building technology that addresses real-world challenges.
+<br/><br/>
 
-We believe technology should go beyond innovation for its own sake. It should solve meaningful problems, create opportunities, and make a measurable difference.
+<img src="https://img.shields.io/badge/STATUS-LIVE-2ea44f?style=flat-square"/>
+<img src="https://img.shields.io/badge/FRAMEWORK-NEXT.JS-black?style=flat-square&logo=next.js"/>
+<img src="https://img.shields.io/badge/LANGUAGE-TYPESCRIPT-3178C6?style=flat-square&logo=typescript"/>
+<img src="https://img.shields.io/badge/DEPLOYMENT-VERCEL-black?style=flat-square&logo=vercel"/>
 
-Our interests span across software engineering, emerging technologies, and hardware-driven innovation.
+<br/><br/>
 
-At DextraSpark, we bring ideas to life through experimentation, creativity, engineering, and continuous learning.
-
-### Our Vision
-
-To build a technology-driven venture that transforms meaningful ideas into practical solutions and contributes to a smarter, more connected future.
-
-### Our Mission
-
-- Develop technology-driven solutions for real-world challenges.
-- Explore emerging technologies and innovative possibilities.
-- Combine software and hardware to create impactful products.
-- Encourage experimentation, creativity, and engineering excellence.
-- Build solutions with purpose, scalability, and long-term value.
+</div>
 
 ---
 
-## ✨ Website Highlights
+## ✦ 01. THE VISION
 
-The DextraSpark website serves as the digital presence of the venture, showcasing its vision, capabilities, people, and projects.
+> **Innovation begins when we stop accepting limitations and start engineering possibilities.**
 
-| Section | Description |
-|---|---|
-| 🏠 Home | Introduces DextraSpark, its vision, and technology-driven approach. |
-| ℹ️ About | Presents the company's identity, mission, and vision. |
-| 🛠️ What We Do | Highlights our technology interests and areas of work. |
-| 💡 Innovation | Showcases our innovation-oriented approach and ideas. |
-| 🚀 Ventures | Introduces the ventures and products associated with DextraSpark. |
-| 👥 People | Introduces the founding team and leadership. |
-| 📩 Contact | Provides a direct way to connect with DextraSpark. |
+DextraSpark is a technology venture driven by curiosity, creativity, engineering, and the ambition to solve real-world problems.
 
----
+We explore the intersection of **software, hardware, robotics, and emerging technologies** to transform ideas into practical solutions.
 
-## 🧠 Areas of Exploration
+Our approach is simple:
 
-We are interested in building across multiple technology domains.
+- Identify meaningful problems.
+- Explore possibilities through technology.
+- Engineer solutions with purpose.
+- Experiment, learn, and continuously improve.
+- Transform concepts into real-world innovations.
 
-### 💻 Software Engineering
-- Web application development
-- Full-stack development
-- Software-based problem solving
-- Digital products and platforms
-
-### 🤖 Hardware & Robotics
-- Robotics and automation
-- Robotic arms and intelligent systems
-- Rover-based projects
-- Hardware-software integration
-
-### 🥽 Emerging Technologies
-- Augmented Reality (AR)
-- Virtual Reality (VR)
-- Experimental technology solutions
-- Research, prototyping, and innovation
+We are not just interested in building technology. We are interested in building technology that matters.
 
 ---
 
-## 🏗️ Ventures & Projects
+## ✦ 02. WHAT WE EXPLORE
 
-DextraSpark aims to transform promising ideas into practical technology ventures.
+<div align="center">
 
-Explore our website to discover the projects, products, and initiatives associated with the venture.
+| 💻 SOFTWARE ENGINEERING | 🤖 HARDWARE & ROBOTICS |
+|:---:|:---:|
+| Full-stack development | Robotics and automation |
+| Web applications | Robotic arms |
+| Digital platforms | Autonomous rovers |
+| Software solutions | Hardware-software integration |
 
-🌐 **Explore:** [DextraSpark — Ventures](https://dextraspark-tech-company.vercel.app/ventures)
+| 🥽 EMERGING TECHNOLOGIES | 💡 INNOVATION & R&D |
+|:---:|:---:|
+| Augmented Reality | Experimental prototypes |
+| Virtual Reality | Research and development |
+| Immersive experiences | Technology exploration |
+| Intelligent systems | Concept-to-product development |
 
----
-
-## 👥 Founding Team
-
-DextraSpark is driven by a founding team passionate about technology, engineering, and innovation.
-
-| Founder | Designation |
-|---|---|
-| **Deepalakshmi S** | Founder & CEO |
-| **Deepak M S** | Co-Founder |
-
-We believe meaningful innovation comes from collaboration, curiosity, and the willingness to build.
-
----
-
-## 🎨 Design & Experience
-
-The website follows a distinctive visual identity designed to reflect DextraSpark's technology-driven vision.
-
-- Dark, cinematic visual theme.
-- Gold-inspired accent palette.
-- Modern typography and clean layouts.
-- Responsive layouts for different screen sizes.
-- Interactive navigation and visual elements.
-- Consistent branding across website sections.
+</div>
 
 ---
 
-## 🛠️ Technology Stack
+## ✦ 03. OUR CAPABILITIES
 
-The project is developed using modern web technologies.
+<table>
+<tr>
+<td width="50%">
 
-| Technology | Purpose |
-|---|---|
-| Next.js | React-based web framework |
-| React | Component-based user interface |
-| TypeScript | Type-safe development |
-| Tailwind CSS | Styling and responsive layouts |
-| Vercel | Hosting and deployment |
-| Git & GitHub | Version control and source management |
+### 🌐 Digital Engineering
+
+Building modern digital experiences, web applications, and software-driven solutions.
+
+</td>
+<td width="50%">
+
+### ⚙️ Intelligent Systems
+
+Exploring automation, robotics, and intelligent hardware systems.
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 🚀 Product Development
+
+Transforming concepts into functional products through iterative engineering.
+
+</td>
+<td width="50%">
+
+### 🔬 Technology Exploration
+
+Experimenting with emerging technologies and discovering new possibilities.
+
+</td>
+</tr>
+</table>
 
 ---
 
-## ⚙️ Getting Started
+## ✦ 04. OUR VENTURES
 
-Follow these steps to run the project locally.
+DextraSpark is designed to grow through ideas, products, and independent technology initiatives.
+
+Our venture ecosystem represents our commitment to exploring different domains and building solutions with practical applications.
+
+<div align="center">
+
+### EXPLORE WHAT WE BUILD
+
+<a href="https://dextraspark-tech-company.vercel.app/ventures">
+  <img src="https://img.shields.io/badge/EXPLORE_OUR_VENTURES-D4AF37?style=for-the-badge&labelColor=101010" alt="Explore Ventures"/>
+</a>
+
+</div>
+
+---
+
+## ✦ 05. THE PEOPLE BEHIND THE VISION
+
+Great technology is built through collaboration, determination, and shared vision.
+
+<table>
+<tr>
+<td align="center" width="50%">
+
+### 👩‍💻 Deepalakshmi S
+
+**Founder & CEO**
+
+Leading the vision, strategy, and technology direction of DextraSpark.
+
+</td>
+<td align="center" width="50%">
+
+### 👨‍💻 Deepak M S
+
+**Co-Founder**
+
+Collaborating on the venture's growth, ideas, and engineering initiatives.
+
+</td>
+</tr>
+</table>
+
+---
+
+## ✦ 06. TECHNOLOGY STACK
+
+Our website is built using modern technologies that support performance, maintainability, and scalability.
+
+<div align="center">
+
+| TECHNOLOGY | PURPOSE |
+|:---:|:---|
+| <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white"/> | Web framework |
+| <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/> | User interface |
+| <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/> | Type-safe development |
+| <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/> | Styling and responsive layouts |
+| <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white"/> | Deployment and hosting |
+| <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/> | Version control |
+| <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/> | Source code management |
+
+</div>
+
+---
+
+## ✦ 07. PROJECT ARCHITECTURE
+
+The project follows a modular Next.js application structure.
+
+```text
+DextraSpark/
+│
+├── app/
+│   ├── page.tsx
+│   ├── about/
+│   ├── people/
+│   ├── contact/
+│   ├── innovation/
+│   ├── what-we-do/
+│   └── ventures/
+│
+├── components/
+│   └── site/
+│       └── contact-form.tsx
+│
+├── public/
+│   └── Static assets and images
+│
+├── package.json
+├── next.config.mjs
+├── tsconfig.json
+└── README.md
+```
+
+*The structure above highlights the primary application areas and selected project files.*
+
+---
+
+## ✦ 08. GETTING STARTED
+
+Want to explore the project locally or contribute to its development?
+
+Follow these steps.
 
 ### Prerequisites
 
-Make sure you have installed:
+Make sure you have:
 
-- [Node.js](https://nodejs.org/)
-- [Git](https://git-scm.com/)
-- [Visual Studio Code](https://code.visualstudio.com/) (recommended)
+- Node.js
+- Git
+- Visual Studio Code (recommended)
+- Corepack with pnpm
 
-### 1. Clone the Repository
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/deepalakshmi-ssr/DextraSpark-Venture.git
 ```
 
-### 2. Navigate to the Project Directory
+### 2. Navigate into the project
 
 ```bash
 cd DextraSpark-Venture
 ```
 
-### 3. Install Dependencies
+### 3. Install dependencies
 
 ```bash
 corepack pnpm install
 ```
 
-### 4. Start the Development Server
+### 4. Start the development server
 
 ```bash
 corepack pnpm dev
 ```
 
-### 5. Open in Your Browser
-
-Visit:
+### 5. Open in your browser
 
 ```text
 http://localhost:3000
 ```
 
-The development server will run locally, and you can begin exploring or modifying the website.
+### Production build
 
----
-
-## 🏗️ Production Build
-
-To create an optimized production build:
+To generate an optimized production build:
 
 ```bash
 corepack pnpm build
 ```
 
-To run the production build locally:
+To start the production server:
 
 ```bash
 corepack pnpm start
@@ -198,68 +272,80 @@ corepack pnpm start
 
 ---
 
-## 🌍 Deployment
+## ✦ 09. DESIGN PHILOSOPHY
 
-DextraSpark is deployed using **Vercel** and connected to the GitHub repository for production deployment.
+DextraSpark's digital identity reflects its approach to technology: bold, modern, focused, and purposeful.
 
-**Live Website:**  
-https://dextraspark-tech-company.vercel.app/
+| DESIGN ELEMENT | DIRECTION |
+|:---|:---|
+| Visual Identity | Dark cinematic aesthetic |
+| Primary Accents | Gold-inspired highlights |
+| Typography | Modern and refined |
+| Layout | Minimal and structured |
+| Experience | Responsive and interactive |
+| Branding | Technology-focused and distinctive |
 
-Updates pushed to the production branch can trigger a new deployment through the connected Vercel project.
-
----
-
-## 📬 Contact & Collaboration
-
-Have an idea, collaboration opportunity, or technology challenge?
-
-We would love to connect.
-
-- 🌐 Website: [DextraSpark](https://dextraspark-tech-company.vercel.app/)
-- 💻 GitHub: [DextraSpark Venture](https://github.com/deepalakshmi-ssr/DextraSpark-Venture)
-- 📧 Email: wmahes991@gmail.com
-
-Visit the [Contact Page](https://dextraspark-tech-company.vercel.app/contact) to get in touch.
+Every visual element is designed to reinforce the identity of DextraSpark.
 
 ---
 
-## 🔮 What's Next?
+## ✦ 10. OUR ROADMAP
 
-DextraSpark is an evolving technology venture. Our journey involves continuous exploration, development, and innovation.
+Our journey is continuously evolving.
 
-Our future direction includes:
-
-- Expanding our software development capabilities.
-- Exploring robotics and hardware-based solutions.
-- Developing and showcasing new technology ventures.
-- Experimenting with emerging technologies.
-- Turning promising concepts into functional prototypes.
-- Building a stronger technology and innovation ecosystem.
-
----
-
-## 🤝 Contributing
-
-We believe collaboration and shared knowledge are important parts of engineering.
-
-For suggestions, discussions, or potential collaborations, feel free to reach out through our website.
+- [x] Establish the DextraSpark digital identity.
+- [x] Develop the official company website.
+- [x] Build the venture and innovation sections.
+- [x] Introduce the founding team.
+- [x] Deploy the website to production.
+- [ ] Expand the technology venture ecosystem.
+- [ ] Develop and showcase new products.
+- [ ] Explore robotics and hardware initiatives.
+- [ ] Build functional prototypes.
+- [ ] Transform innovative concepts into real-world solutions.
 
 ---
 
-## 📄 License
+## ✦ 11. CONNECT WITH US
 
-This project is maintained as part of the DextraSpark technology venture.
+Have an idea? Interested in collaboration? Want to explore possibilities together?
 
-Unless otherwise specified, the source code and associated assets are not granted for unrestricted redistribution or commercial reuse.
+We believe meaningful innovation grows through conversations and collaboration.
+
+<div align="center">
+
+<a href="https://dextraspark-tech-company.vercel.app/">
+  <img src="https://img.shields.io/badge/OFFICIAL_WEBSITE-D4AF37?style=for-the-badge&labelColor=101010" alt="Website"/>
+</a>
+
+<a href="https://github.com/deepalakshmi-ssr">
+  <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&labelColor=101010" alt="GitHub"/>
+</a>
+
+<a href="https://dextraspark-tech-company.vercel.app/contact">
+  <img src="https://img.shields.io/badge/CONTACT_US-D4AF37?style=for-the-badge&labelColor=101010" alt="Contact"/>
+</a>
+
+**Email:** wmahes991@gmail.com
+
+</div>
 
 ---
 
-<p align="center">
-  <strong>⚡ DEXTRASPARK</strong>
-  <br/>
-  <em>Explore. Engineer. Innovate.</em>
-  <br/><br/>
-  Building technology around problems that matter.
-  <br/><br/>
-  <a href="https://dextraspark-tech-company.vercel.app/">Visit Our Website</a>
-</p>
+<div align="center">
+
+# ⚡ DEXTRASPARK
+
+### EXPLORE. ENGINEER. INNOVATE.
+
+*Building technology around problems that matter.*
+
+<br/>
+
+<img src="https://img.shields.io/badge/BUILT_WITH-CURIOSITY_&_INNOVATION-D4AF37?style=for-the-badge&labelColor=101010"/>
+
+<br/><br/>
+
+**© DextraSpark. All Rights Reserved.**
+
+</div>
